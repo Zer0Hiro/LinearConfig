@@ -1,0 +1,4 @@
+main = "worker.js"
+compatibility_date = "2026-10-01"
+workers_dev = true
+# The worker name comes from WORKER_NAME in projects/<project>/config.env (wrangler --name).

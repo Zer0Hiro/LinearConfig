@@ -1,0 +1,9 @@
+# Secrets (API keys, webhook URLs) - never commit; see .env.example
+.env
+
+# Cloudflare wrangler local cache
+.wrangler/
+
+# Per-project presets stay local (team details, Discord user IDs); only the template is shared
+projects/*
+!projects/example/
